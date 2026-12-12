@@ -26,18 +26,24 @@ function initTypewriter() {
     const nameElement = document.getElementById('typed-name');
     if (!nameElement) return;
 
-    const name = 'Abdallah El-Hakawati';
+    // The name is in the HTML for search engines and no-JS visitors; retype it for the effect.
+    const name = nameElement.getAttribute('data-text') || nameElement.textContent.trim();
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    nameElement.textContent = '';
     let index = 0;
 
     function type() {
         if (index < name.length) {
             nameElement.textContent += name.charAt(index);
             index++;
-            setTimeout(type, 100);
+            setTimeout(type, 90);
+        } else {
+            nameElement.classList.add('typed-done');
         }
     }
 
-    setTimeout(type, 500);
+    setTimeout(type, 400);
 }
 
 // ===== Custom Cursor =====
@@ -74,7 +80,7 @@ function initCustomCursor() {
     animate();
 
     // Hover effects
-    const hoverElements = document.querySelectorAll('a, button, .project-card, .competition-card, .tech-icon');
+    const hoverElements = document.querySelectorAll('a, button, .project-card, .competition-card, .tech-icon, .certification-card, .contact-social-card');
 
     hoverElements.forEach(el => {
         el.addEventListener('mouseenter', () => {
@@ -228,18 +234,20 @@ function initCounterAnimation() {
 }
 
 function animateCounter(element, target) {
+    const suffix = element.hasAttribute('data-suffix') ? element.getAttribute('data-suffix') : '+';
+    const format = (n) => n.toLocaleString('en-US');
     let current = 0;
-    const increment = target / 50;
-    const duration = 2000;
-    const stepTime = duration / 50;
+    const steps = 50;
+    const increment = target / steps;
+    const stepTime = 2000 / steps;
 
     const timer = setInterval(() => {
         current += increment;
         if (current >= target) {
-            element.textContent = target + '+';
+            element.textContent = format(target) + suffix;
             clearInterval(timer);
         } else {
-            element.textContent = Math.floor(current);
+            element.textContent = format(Math.floor(current));
         }
     }, stepTime);
 }

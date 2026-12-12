@@ -12,9 +12,53 @@
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdallah El-Hakawati | AI Engineer: LLMs, RAG &amp; ML</title>
     <meta name="description"
-        content="Abdallah El-Hakawati - Data Science & AI Student | Deep Learning, Computer Vision, LLMs">
-    <title>Abdallah El-Hakawati | AI & Data Science</title>
+        content="Abdallah El-Hakawati is an AI Engineer in Amman, Jordan, building production LLM systems: RAG pipelines, real-time voice agents and ML safety tools. Projects, CV and contact.">
+    <meta name="author" content="Abdallah El-Hakawati">
+    <meta name="theme-color" content="#0a0a0f">
+    <link rel="canonical" href="https://ihakawati.github.io/">
+
+    <!-- Link previews on LinkedIn, WhatsApp, X, Slack -->
+    <meta property="og:type" content="profile">
+    <meta property="og:site_name" content="Abdallah El-Hakawati">
+    <meta property="og:title" content="Abdallah El-Hakawati | AI Engineer">
+    <meta property="og:description"
+        content="AI Engineer building production LLM systems: RAG pipelines, real-time voice agents and ML safety tools.">
+    <meta property="og:url" content="https://ihakawati.github.io/">
+    <meta property="og:image" content="https://ihakawati.github.io/assets/images/abdallah-el-hakawati-ai-engineer.jpg">
+    <meta property="profile:first_name" content="Abdallah">
+    <meta property="profile:last_name" content="El-Hakawati">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Abdallah El-Hakawati | AI Engineer">
+    <meta name="twitter:image" content="https://ihakawati.github.io/assets/images/abdallah-el-hakawati-ai-engineer.jpg">
+
+    <!-- Tells search engines these profiles are all the same person -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "@id": "https://ihakawati.github.io/#person",
+      "name": "Abdallah El-Hakawati",
+      "alternateName": ["Abdallah Elhakawati", "Abdallah Hakawati", "Abdallah El Hakawati", "iHakawaTi"],
+      "jobTitle": "AI Engineer",
+      "description": "AI Engineer building production LLM systems: RAG pipelines, real-time voice agents, LLM evaluation and ML safety tooling.",
+      "url": "https://ihakawati.github.io/",
+      "image": "https://ihakawati.github.io/assets/images/abdallah-el-hakawati-ai-engineer.jpg",
+      "email": "mailto:abdallahelhakawati@gmail.com",
+      "address": { "@type": "PostalAddress", "addressLocality": "Amman", "addressCountry": "JO" },
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": "Applied Science Private University" },
+      "knowsAbout": ["Large Language Models", "Retrieval-Augmented Generation", "Voice AI agents", "LLM evaluation", "Machine Learning", "Deep Learning", "Computer Vision", "PyTorch", "Google Cloud Platform", "ML safety and privacy"],
+      "sameAs": [
+        "https://github.com/iHakawaTi",
+        "https://www.linkedin.com/in/abdallahelhakawati/",
+        "https://www.kaggle.com/abdallahelhakawati",
+        "https://pypi.org/project/valencity/",
+        "https://codeforces.com/profile/iHakawaTi"
+      ]
+    }
+    </script>
+
     <link rel="icon" type="image/png" href="favicon.png">
     <link rel="apple-touch-icon" href="favicon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -27,29 +71,37 @@
         crossorigin="anonymous" referrerpolicy="no-referrer">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/effects.css">
+    <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 
 <body>
+    <!-- Scroll progress -->
+    <div class="scroll-progress" aria-hidden="true"></div>
+
     <!-- Global Neural Network Background -->
     <canvas id="global-neural-canvas"></canvas>
+    <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div class="spotlight" aria-hidden="true"></div>
 
     <div class="cursor"></div>
     <div class="cursor-trail"></div>
 
     <nav class="navbar" id="navbar">
         <div class="nav-container">
-            <a href="#home" class="nav-logo"><span class="logo-bracket">&lt;</span>AH<span
+            <a href="#home" class="nav-logo" aria-label="Abdallah El-Hakawati, home"><span class="logo-bracket">&lt;</span>AH<span
                     class="logo-bracket">/&gt;</span></a>
             <ul class="nav-menu">
                 <li><a href="#home" class="nav-link">Home</a></li>
                 <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#journey" class="nav-link">Journey</a></li>
-                <li><a href="#competitions" class="nav-link">Competitions</a></li>
+                <li><a href="#journey" class="nav-link">Experience</a></li>
                 <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#competitions" class="nav-link">Awards</a></li>
                 <li><a href="#skills" class="nav-link">Skills</a></li>
                 <li><a href="#contact" class="nav-link">Contact</a></li>
             </ul>
             <div class="nav-actions">
+                <a href="assets/resume.pdf" class="nav-cv" target="_blank" rel="noopener"><i class="fas fa-file-lines"></i> CV</a>
                 <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
                     <i class="fas fa-moon"></i><i class="fas fa-sun"></i>
                 </button>
@@ -63,8 +115,7 @@
     <div class="focus-banner">
         <div class="focus-content">
             <span class="focus-icon"><i class="fas fa-brain"></i></span>
-            <span class="focus-text">Currently exploring: <strong>Deep Learning • LLMs • Transformers •
-                    MCP</strong></span>
+            <span class="focus-text">Currently building: <strong>LLM agents • RAG • Voice AI • RL for digital health</strong></span>
             <span class="focus-pulse"></span>
         </div>
     </div>
@@ -72,30 +123,36 @@
     <section class="hero" id="home">
         <canvas id="neural-canvas"></canvas>
         <div class="hero-content">
-            <div class="hero-badge animate-fade-in"><span class="badge-dot"></span>Open to opportunities</div>
+            <div class="hero-badge animate-fade-in"><span class="badge-dot"></span>Open to roles in KSA, UAE, Qatar, Kuwait, Oman &amp; remote</div>
             <h1 class="hero-title">
                 <span class="greeting">Hi, I'm</span>
-                <span class="name" id="typed-name"></span><span class="cursor-blink">|</span>
+                <span class="name glitch-name" id="typed-name" data-text="Abdallah El-Hakawati">Abdallah El-Hakawati</span><span class="cursor-blink">|</span>
             </h1>
-            <p class="hero-subtitle animate-slide-up">
-                <span class="highlight">Data Science & AI</span> • <span class="highlight">Deep Learning</span> • <span
-                    class="highlight">Quinx</span>
+            <p class="hero-role">
+                <span class="role-static">AI Engineer</span>
+                <span class="role-sep">/</span>
+                <span class="role-rotator" id="role-rotator" data-roles='["LLM &amp; RAG systems","Real-time voice agents","Computer vision","ML safety tooling","Forward deployed engineering"]'>LLM &amp; RAG systems</span>
             </p>
-            <p class="hero-description animate-slide-up delay-1">Turning complex problems into intelligent solutions.
-                Building the future one model at a time.</p>
+            <p class="hero-description animate-slide-up delay-1">I ship AI that runs in production: LLM pipelines with
+                real evaluation, RAG and voice agents for clinics and businesses, and computer vision models that won
+                1st place twice. Amman, Jordan.</p>
             <div class="hero-buttons animate-slide-up delay-2">
-                <a href="#projects" class="btn btn-primary"><i class="fas fa-rocket"></i> View Projects</a>
-                <a href="assets/resume.pdf" class="btn btn-secondary" download><i class="fas fa-download"></i> Download
-                    Resume</a>
+                <a href="#projects" class="btn btn-primary magnetic"><i class="fas fa-rocket"></i> View Projects</a>
+                <a href="assets/resume.pdf" class="btn btn-secondary magnetic" download="Abdallah_El-Hakawati_CV.pdf"><i
+                        class="fas fa-download"></i> Download CV</a>
             </div>
             <div class="hero-socials animate-fade-in delay-3">
-                <a href="https://github.com/iHakawaTi" target="_blank" class="social-link" title="GitHub"><i
+                <a href="https://github.com/iHakawaTi" target="_blank" rel="noopener me" class="social-link magnetic" title="GitHub" aria-label="GitHub"><i
                         class="fab fa-github"></i></a>
-                <a href="https://www.linkedin.com/in/abdallahelhakawati/" target="_blank" class="social-link"
-                    title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                <a href="https://codeforces.com/profile/iHakawaTi" target="_blank" class="social-link"
-                    title="Codeforces"><i class="fas fa-code"></i></a>
-                <a href="mailto:abdallahelhakawati@gmail.com" class="social-link" title="Email"><i
+                <a href="https://www.linkedin.com/in/abdallahelhakawati/" target="_blank" rel="noopener me" class="social-link magnetic"
+                    title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://www.kaggle.com/abdallahelhakawati" target="_blank" rel="noopener me" class="social-link magnetic"
+                    title="Kaggle" aria-label="Kaggle"><i class="fab fa-kaggle"></i></a>
+                <a href="https://pypi.org/project/valencity/" target="_blank" rel="noopener" class="social-link magnetic"
+                    title="Valencity on PyPI" aria-label="PyPI"><i class="fab fa-python"></i></a>
+                <a href="https://codeforces.com/profile/iHakawaTi" target="_blank" rel="noopener me" class="social-link magnetic"
+                    title="Codeforces" aria-label="Codeforces"><i class="fas fa-code"></i></a>
+                <a href="mailto:abdallahelhakawati@gmail.com" class="social-link magnetic" title="Email" aria-label="Email"><i
                         class="fas fa-envelope"></i></a>
             </div>
         </div>
@@ -106,37 +163,44 @@
         </div>
     </section>
 
+    <!-- Tech marquee -->
+    <div class="marquee" aria-label="Main tools">
+        <div class="marquee-track">
+            <span>Python</span><span>PyTorch</span><span>LangGraph</span><span>RAG</span><span>Gemini</span><span>Claude</span><span>GPT</span><span>Llama 3</span><span>Retell AI</span><span>Twilio</span><span>Pinecone</span><span>ChromaDB</span><span>GCP</span><span>BigQuery</span><span>Cloud Run</span><span>Docker</span><span>FastAPI</span><span>YOLO</span><span>HuggingFace</span><span>Flutter</span><span>Supabase</span><span>n8n</span>
+        </div>
+    </div>
+
     <section class="about section" id="about">
         <div class="container">
             <h2 class="section-title"><span class="title-number">01.</span> About Me</h2>
             <div class="about-content">
                 <div class="about-image">
-                    <div class="image-wrapper">
-                        <img src="assets/images/WhatsApp Image 2026-01-17 at 3.52.32 AM.jpeg" alt="Abdallah El-Hakawati"
-                            class="profile-image">
+                    <div class="image-wrapper tilt">
+                        <img src="assets/images/abdallah-el-hakawati-ai-engineer.jpg"
+                            alt="Abdallah El-Hakawati, AI Engineer" class="profile-image" width="400" height="400">
                         <div class="image-border"></div>
                         <div class="image-glow"></div>
                     </div>
                 </div>
                 <div class="about-text">
-                    <p>Hello! I'm <span class="highlight">Abdallah El-Hakawati</span>, a 3rd year <span
-                            class="highlight">Data Science & AI</span> student at Applied Science Private University
-                        with an obsession for deep learning and building intelligent systems that actually work.</p>
-                    <p>I'm the founder of <span class="highlight">Quinx</span> — a competitive team I created that
-                        competes across various fields including programming, machine learning, computer vision, and
-                        hackathons. We push boundaries together and consistently achieve top placements.</p>
-                    <p>From winning programming competitions to building real-time computer vision systems and workflow
-                        automations with n8n, I'm
-                        constantly pushing boundaries. My current focus spans Deep Learning, LLMs, Transformers,
-                        Computer Vision, Cloud (AWS & GCP), and Automation.</p>
+                    <p>I'm <span class="highlight">Abdallah El-Hakawati</span>, an <span class="highlight">AI
+                            Engineer</span> who builds systems end to end, from the model to the deploy. I studied
+                        Data Science &amp; AI at Applied Science Private University with a <span class="highlight">4.0/4.0
+                            GPA</span>.</p>
+                    <p>At <span class="highlight">MBC Group (Shahid)</span> I built an LLM metadata-enrichment pipeline
+                        with an evaluation harness. At <span class="highlight">TechVancer</span> I shipped a real-time
+                        voice receptionist for a 7-clinic group and RAG pipelines for clients. On the side I publish
+                        <span class="highlight">Valencity</span>, an ML safety toolkit on PyPI.</p>
+                    <p>I also founded <span class="highlight">Quinx</span>, a competitive team that has taken 1st place
+                        in multi-object tracking, object detection and programming contests.</p>
                     <div class="about-stats">
-                        <div class="stat-item"><span class="stat-number" data-count="30">0</span><span
-                                class="stat-label">Projects</span></div>
-                        <div class="stat-item"><span class="stat-number" data-count="100">0</span><span
-                                class="stat-label">Contributions</span></div>
-                        <div class="stat-item"><span class="stat-number" data-count="10">0</span><span
-                                class="stat-label">Competitions</span></div>
-                        <div class="stat-item"><span class="stat-number" data-count="35">0</span><span
+                        <div class="stat-item"><span class="stat-number" data-count="3000" data-suffix="+">0</span><span
+                                class="stat-label">PyPI downloads</span></div>
+                        <div class="stat-item"><span class="stat-number" data-count="3" data-suffix="x">0</span><span
+                                class="stat-label">1st places</span></div>
+                        <div class="stat-item"><span class="stat-number" data-count="7" data-suffix="">0</span><span
+                                class="stat-label">Clinics served by one voice agent</span></div>
+                        <div class="stat-item"><span class="stat-number" data-count="35" data-suffix="+">0</span><span
                                 class="stat-label">Certifications</span></div>
                     </div>
                 </div>
@@ -146,111 +210,73 @@
 
     <section class="journey section" id="journey">
         <div class="container">
-            <h2 class="section-title"><span class="title-number">02.</span> My Journey</h2>
+            <h2 class="section-title"><span class="title-number">02.</span> Experience &amp; Education</h2>
             <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"><i class="fas fa-tv"></i></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Jul 2026 - Sep 2026</span>
+                        <h3>AI Engineer Intern</h3>
+                        <p class="timeline-place">MBC Group, Shahid · Amman</p>
+                        <ul class="timeline-points">
+                            <li>Built an LLM metadata-enrichment pipeline (Gemini 2.5 Flash) pulling context from 5
+                                sources and returning schema-constrained JSON with confidence and cited evidence.</li>
+                            <li>Built an evaluation harness on 268 approved field instances and proposed a per-field
+                                auto-publish or review policy.</li>
+                            <li>Auto-filled about 3,000 missing values (about 40% fewer gaps); wrote LookML on BigQuery
+                                and delivered 3 Looker Studio reports.</li>
+                        </ul>
+                        <div class="timeline-tags"><span class="tag">Gemini</span><span class="tag">LLM Eval</span><span
+                                class="tag">BigQuery</span><span class="tag">LookML</span></div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"><i class="fas fa-headset"></i></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Oct 2025 - Jun 2026</span>
+                        <h3>AI Solutions Architect</h3>
+                        <p class="timeline-place">TechVancer · Amman</p>
+                        <ul class="timeline-points">
+                            <li>Built and deployed a real-time voice receptionist for a 7-clinic group with live call
+                                summaries.</li>
+                            <li>Built RAG pipelines indexing up to 160 documents per client in Pinecone and ChromaDB.
+                            </li>
+                            <li>Delivered 4 AI projects end to end across education, finance, investment and clinical
+                                work.</li>
+                        </ul>
+                        <div class="timeline-tags"><span class="tag">Retell AI</span><span class="tag">Twilio</span><span
+                                class="tag">RAG</span><span class="tag">Pinecone</span></div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"><i class="fas fa-laptop-code"></i></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2024 - Present</span>
+                        <h3>Freelance AI Engineer</h3>
+                        <p class="timeline-place">Independent · Remote</p>
+                        <ul class="timeline-points">
+                            <li>Moved 5+ clients from manual workflows to 24/7 automation on GCP Cloud Run with Docker.
+                            </li>
+                            <li>Built AI chatbots, schedulers and voice receptionists for clinics, gyms and e-commerce.
+                            </li>
+                            <li>Built an Android app (Flutter + Kotlin) that reads on-screen fares in 12 currencies,
+                                with Supabase Auth and Row Level Security.</li>
+                        </ul>
+                        <div class="timeline-tags"><span class="tag">Cloud Run</span><span class="tag">n8n</span><span
+                                class="tag">Flutter</span><span class="tag">Kotlin</span></div>
+                    </div>
+                </div>
                 <div class="timeline-item">
                     <div class="timeline-marker"><i class="fas fa-graduation-cap"></i></div>
                     <div class="timeline-content">
-                        <span class="timeline-date">2023 - Present</span>
-                        <h3>B.Sc. in Data Science & Artificial Intelligence</h3>
-                        <p class="timeline-place">Applied Science Private University</p>
-                        <p>Specializing in Machine Learning, Deep Learning, Computer Vision, and NLP. Currently in 3rd
-                            year.</p>
+                        <span class="timeline-date">2023 - 2026</span>
+                        <h3>B.Sc. Data Science &amp; Artificial Intelligence</h3>
+                        <p class="timeline-place">Applied Science Private University · Amman</p>
+                        <p>GPA 4.0/4.0, top 5 in the major, Dean's Honor List. Graduation project: Tribe V2, an
+                            RL-driven PTSD digital brain twin.</p>
                         <div class="timeline-tags"><span class="tag">Deep Learning</span><span class="tag">Computer
-                                Vision</span><span class="tag">NLP</span><span class="tag">Cloud</span></div>
+                                Vision</span><span class="tag">NLP</span><span class="tag">RL</span></div>
                     </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-marker"><i class="fas fa-trophy"></i></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">2023 - Present</span>
-                        <h3>Competition Domination Era</h3>
-                        <p class="timeline-place">Multiple Universities & Platforms</p>
-                        <p>Won multiple 1st places in JPC7, Inter-university ML Contest, Computer Vision Competition,
-                            and more.</p>
-                        <div class="timeline-tags"><span class="tag">1st Place JPC7</span><span class="tag">1st Place ML
-                                Contest</span><span class="tag">1st Place CV</span></div>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-marker"><i class="fas fa-certificate"></i></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">2023 - Present</span>
-                        <h3>35+ Professional Certifications</h3>
-                        <p class="timeline-place">Various Platforms</p>
-                        <p>Continuously learning and earning certifications in AI, ML, Cloud, and development
-                            technologies.</p>
-                        <div class="timeline-tags"><span class="tag">AI/ML</span><span class="tag">Cloud</span><span
-                                class="tag">Development</span></div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="competitions section" id="competitions">
-        <div class="container">
-            <h2 class="section-title"><span class="title-number">03.</span> Competitions & Achievements</h2>
-            <div class="filter-buttons">
-                <button class="filter-btn active" data-filter="all">All</button>
-                <button class="filter-btn" data-filter="programming">Programming</button>
-                <button class="filter-btn" data-filter="ml">Machine Learning</button>
-                <button class="filter-btn" data-filter="cv">Computer Vision</button>
-            </div>
-            <div class="competitions-grid">
-                <div class="competition-card" data-category="programming">
-                    <div class="card-glow"></div>
-                    <div class="card-icon"><i class="fas fa-trophy"></i></div>
-                    <div class="card-badge">1st Place</div>
-                    <h3>JPC7 Programming Competition</h3>
-                    <p>Competitive programming contest showcasing algorithmic problem-solving skills.</p>
-                    <div class="card-footer"><span class="card-date">2024</span><span
-                            class="card-type">Programming</span></div>
-                </div>
-                <div class="competition-card" data-category="ml">
-                    <div class="card-glow"></div>
-                    <div class="card-icon"><i class="fas fa-trophy"></i></div>
-                    <div class="card-badge">1st Place</div>
-                    <h3>Inter-university ML Contest</h3>
-                    <p>Machine learning competition between multiple universities. Built winning ML solution.</p>
-                    <div class="card-footer"><span class="card-date">2024</span><span class="card-type">Machine
-                            Learning</span></div>
-                </div>
-                <div class="competition-card" data-category="cv">
-                    <div class="card-glow"></div>
-                    <div class="card-icon"><i class="fas fa-trophy"></i></div>
-                    <div class="card-badge">1st Place</div>
-                    <h3>Computer Vision Competition</h3>
-                    <p>Developed high-performance CV solution achieving top accuracy and speed.</p>
-                    <div class="card-footer"><span class="card-date">2024</span><span class="card-type">Computer
-                            Vision</span></div>
-                </div>
-                <div class="competition-card" data-category="ml">
-                    <div class="card-glow"></div>
-                    <div class="card-icon"><i class="fas fa-medal"></i></div>
-                    <div class="card-badge">2nd Place</div>
-                    <h3>Inter-university ML Contest v2</h3>
-                    <p>Second edition of the inter-university ML competition with advanced challenges.</p>
-                    <div class="card-footer"><span class="card-date">2025</span><span class="card-type">Machine
-                            Learning</span></div>
-                </div>
-                <div class="competition-card" data-category="programming">
-                    <div class="card-glow"></div>
-                    <div class="card-icon"><i class="fas fa-medal"></i></div>
-                    <div class="card-badge">2nd Place</div>
-                    <h3>Hour of Code</h3>
-                    <p>Coding challenge demonstrating rapid problem-solving and programming skills.</p>
-                    <div class="card-footer"><span class="card-date">2024</span><span
-                            class="card-type">Programming</span></div>
-                </div>
-                <div class="competition-card" data-category="ml">
-                    <div class="card-glow"></div>
-                    <div class="card-icon"><i class="fas fa-star"></i></div>
-                    <div class="card-badge">Top 10</div>
-                    <h3>AI Week Hackathon</h3>
-                    <p>Intensive AI hackathon building innovative solutions under time pressure.</p>
-                    <div class="card-footer"><span class="card-date">2024</span><span
-                            class="card-type">AI/Hackathon</span></div>
                 </div>
             </div>
         </div>
@@ -258,26 +284,78 @@
 
     <section class="projects section" id="projects">
         <div class="container">
-            <h2 class="section-title"><span class="title-number">04.</span> Projects & Repositories</h2>
+            <h2 class="section-title"><span class="title-number">03.</span> Featured Projects</h2>
             <div class="projects-grid">
-                <div class="project-card featured">
+                <div class="project-card featured glow-border">
+                    <div class="project-image">
+                        <div class="project-placeholder"><i class="fas fa-shield-halved"></i></div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/iHakawaTi/Valencity" target="_blank" rel="noopener"
+                                    class="project-link" aria-label="Valencity on GitHub"><i class="fab fa-github"></i></a>
+                                <a href="https://pypi.org/project/valencity/" target="_blank" rel="noopener"
+                                    class="project-link" aria-label="Valencity on PyPI"><i class="fab fa-python"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-label">📦 Published on PyPI · 3,000+ downloads</div>
+                        <h3>Valencity: ML Safety &amp; Privacy Toolkit</h3>
+                        <p>Open-source package for PII detection and masking (50+ types), schema validation, drift
+                            detection (KS, JS, PSI), leakage-safe cross-validation, a CLI and HTML reports.</p>
+                        <div class="project-tech">
+                            <span>Python</span><span>scikit-learn</span><span>spaCy</span><span>pandas</span>
+                        </div>
+                        <div class="project-cta"><a href="https://github.com/iHakawaTi/Valencity" target="_blank" rel="noopener">Code <i class="fas fa-arrow-right"></i></a><a href="https://pypi.org/project/valencity/" target="_blank" rel="noopener">PyPI <i class="fas fa-arrow-right"></i></a></div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder"><i class="fas fa-brain"></i></div>
+                        <div class="project-overlay">
+                            <div class="project-links"><span class="project-link" aria-hidden="true"><i class="fas fa-flask"></i></span></div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-label">🎓 Graduation project · 2026</div>
+                        <h3>Tribe V2: PTSD Digital Brain Twin</h3>
+                        <p>RL-driven architecture for PTSD brain twins. A Branching Dueling Double DQN agent adapts
+                            session intensity on simulated patients with a safety-first reward.</p>
+                        <div class="project-tech"><span>PyTorch</span><span>RL</span><span>LoRA/PEFT</span><span>Diffusion</span></div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder"><i class="fas fa-droplet"></i></div>
+                        <div class="project-overlay">
+                            <div class="project-links"><a href="https://github.com/iHakawaTi/Hayat" target="_blank"
+                                    rel="noopener" class="project-link" aria-label="Hayat on GitHub"><i class="fab fa-github"></i></a></div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-label">🏅 Crown Prince Award submission</div>
+                        <h3>Hayat: AI Blood Donation Platform</h3>
+                        <p>Bilingual donor and hospital app with a Llama 3 assistant. A FastAPI backend serves 3 models:
+                            demand forecasting, donor show-rate and fulfillment time.</p>
+                        <div class="project-tech"><span>Flutter</span><span>Supabase</span><span>FastAPI</span><span>Llama 3</span></div>
+                        <div class="project-cta"><a href="https://github.com/iHakawaTi/Hayat" target="_blank" rel="noopener">Code <i class="fas fa-arrow-right"></i></a></div>
+                    </div>
+                </div>
+                <div class="project-card">
                     <div class="project-image">
                         <div class="project-placeholder"><i class="fas fa-video"></i></div>
                         <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://github.com/iHakawaTi/MOT17-Challenge" target="_blank"
-                                    class="project-link"><i class="fab fa-github"></i></a>
-                            </div>
+                            <div class="project-links"><a href="https://github.com/iHakawaTi/MOT17-Challenge"
+                                    target="_blank" rel="noopener" class="project-link" aria-label="MOT17 on GitHub"><i class="fab fa-github"></i></a></div>
                         </div>
                     </div>
                     <div class="project-content">
                         <div class="project-label">🏆 1st Place Solution</div>
                         <h3>MOT17 Multi-Object Tracking</h3>
-                        <p>High-performance tracking pipeline using YOLOv11l + BoT-SORT. Optimized for NVIDIA A100 with
-                            Re-ID and GMC.</p>
-                        <div class="project-tech">
-                            <span>Python</span><span>YOLOv11</span><span>BoT-SORT</span><span>NVIDIA A100</span>
-                        </div>
+                        <p>YOLOv11l + BoT-SORT tracking pipeline with custom Re-ID and camera motion compensation.
+                            IDF1 81.3%.</p>
+                        <div class="project-tech"><span>Python</span><span>YOLOv11</span><span>BoT-SORT</span><span>Re-ID</span></div>
+                        <div class="project-cta"><a href="https://github.com/iHakawaTi/MOT17-Challenge" target="_blank" rel="noopener">Code <i class="fas fa-arrow-right"></i></a></div>
                     </div>
                 </div>
                 <div class="project-card">
@@ -285,15 +363,32 @@
                         <div class="project-placeholder"><i class="fas fa-eye"></i></div>
                         <div class="project-overlay">
                             <div class="project-links"><a href="https://github.com/iHakawaTi/PASCAL-VOC-2012-Challenge"
-                                    target="_blank" class="project-link"><i class="fab fa-github"></i></a></div>
+                                    target="_blank" rel="noopener" class="project-link" aria-label="PASCAL VOC on GitHub"><i class="fab fa-github"></i></a></div>
                         </div>
                     </div>
                     <div class="project-content">
                         <div class="project-label">🏆 1st Place Solution</div>
-                        <h3>PASCAL VOC Detection</h3>
-                        <p>Efficient detection with YOLOv11n achieving 110 FPS with 5MB model. Optimized for limited
-                            hardware.</p>
+                        <h3>PASCAL VOC 2012 Detection</h3>
+                        <p>Edge-optimized YOLOv11n detector running at 110 FPS with a 5 MB model.</p>
                         <div class="project-tech"><span>Python</span><span>YOLOv11</span><span>PyTorch</span></div>
+                        <div class="project-cta"><a href="https://github.com/iHakawaTi/PASCAL-VOC-2012-Challenge" target="_blank" rel="noopener">Code <i class="fas fa-arrow-right"></i></a></div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder"><i class="fas fa-user-shield"></i></div>
+                        <div class="project-overlay">
+                            <div class="project-links"><a href="https://github.com/iHakawaTi/Jarvis" target="_blank"
+                                    rel="noopener" class="project-link" aria-label="JARVIS on GitHub"><i class="fab fa-github"></i></a></div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-label">⭐ AI Week Hackathon · Top 10</div>
+                        <h3>JARVIS: Face Recognition Access System</h3>
+                        <p>InceptionResNetV1 face recognition with MTCNN alignment: 105 identities at 99% validation
+                            accuracy, served through Flask with an access list and a Groq LLM chat.</p>
+                        <div class="project-tech"><span>PyTorch</span><span>MTCNN</span><span>Flask</span><span>Docker</span></div>
+                        <div class="project-cta"><a href="https://github.com/iHakawaTi/Jarvis" target="_blank" rel="noopener">Code <i class="fas fa-arrow-right"></i></a></div>
                     </div>
                 </div>
                 <div class="project-card">
@@ -301,48 +396,89 @@
                         <div class="project-placeholder"><i class="fas fa-hand-paper"></i></div>
                         <div class="project-overlay">
                             <div class="project-links"><a href="https://github.com/iHakawaTi/GestraSpeak"
-                                    target="_blank" class="project-link"><i class="fab fa-github"></i></a></div>
+                                    target="_blank" rel="noopener" class="project-link" aria-label="GestraSpeak on GitHub"><i class="fab fa-github"></i></a></div>
                         </div>
                     </div>
                     <div class="project-content">
                         <h3>GestraSpeak</h3>
-                        <p>Real-time sign language translation using MediaPipe and OpenCV. Converts gestures to audible
+                        <p>Real-time sign language translation with MediaPipe and OpenCV that turns gestures into
                             speech.</p>
                         <div class="project-tech"><span>Python</span><span>MediaPipe</span><span>OpenCV</span></div>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-image">
-                        <div class="project-placeholder"><i class="fas fa-robot"></i></div>
-                        <div class="project-overlay">
-                            <div class="project-links"><a href="https://github.com/iHakawaTi/jarvis" target="_blank"
-                                    class="project-link"><i class="fab fa-github"></i></a></div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>Jarvis</h3>
-                        <p>AI assistant project inspired by Iron Man's JARVIS for automation and intelligent
-                            interaction.</p>
-                        <div class="project-tech"><span>JavaScript</span><span>AI</span><span>Automation</span></div>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-image">
-                        <div class="project-placeholder"><i class="fas fa-futbol"></i></div>
-                        <div class="project-overlay">
-                            <div class="project-links"><a href="https://github.com/iHakawaTi/PitchBooker"
-                                    target="_blank" class="project-link"><i class="fab fa-github"></i></a></div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>PitchBooker</h3>
-                        <p>Pitch booking app with Flutter and Firebase. Real-time slot booking for sports fields.</p>
-                        <div class="project-tech"><span>Flutter</span><span>Dart</span><span>Firebase</span></div>
+                        <div class="project-cta"><a href="https://github.com/iHakawaTi/GestraSpeak" target="_blank" rel="noopener">Code <i class="fas fa-arrow-right"></i></a></div>
                     </div>
                 </div>
             </div>
-            <div class="projects-cta"><a href="https://github.com/iHakawaTi" target="_blank" class="btn btn-outline"><i
-                        class="fab fa-github"></i> View All 15+ Repos on GitHub</a></div>
+            <div class="projects-cta"><a href="https://github.com/iHakawaTi?tab=repositories" target="_blank" rel="noopener"
+                    class="btn btn-outline magnetic"><i class="fab fa-github"></i> See all repositories on GitHub</a></div>
+        </div>
+    </section>
+
+    <section class="competitions section" id="competitions">
+        <div class="container">
+            <h2 class="section-title"><span class="title-number">04.</span> Competitions &amp; Awards</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="cv">Computer Vision</button>
+                <button class="filter-btn" data-filter="ml">ML &amp; AI</button>
+                <button class="filter-btn" data-filter="programming">Programming</button>
+            </div>
+            <div class="competitions-grid">
+                <div class="competition-card" data-category="cv">
+                    <div class="card-glow"></div>
+                    <div class="card-icon"><i class="fas fa-trophy"></i></div>
+                    <div class="card-badge">1st Place</div>
+                    <h3>MOT17 Multi-Object Tracking</h3>
+                    <p>Beat about 30 teams with YOLOv11l + BoT-SORT, custom Re-ID and GMC. IDF1 81.3%.</p>
+                    <div class="card-footer"><span class="card-date">2025</span><span class="card-type">Computer
+                            Vision</span></div>
+                </div>
+                <div class="competition-card" data-category="cv">
+                    <div class="card-glow"></div>
+                    <div class="card-icon"><i class="fas fa-trophy"></i></div>
+                    <div class="card-badge">1st Place</div>
+                    <h3>PASCAL VOC 2012 Detection</h3>
+                    <p>Beat about 30 teams with an edge-optimized YOLOv11n at 110 FPS and 5 MB.</p>
+                    <div class="card-footer"><span class="card-date">2025</span><span class="card-type">Computer
+                            Vision</span></div>
+                </div>
+                <div class="competition-card" data-category="programming">
+                    <div class="card-glow"></div>
+                    <div class="card-icon"><i class="fas fa-trophy"></i></div>
+                    <div class="card-badge">1st Place</div>
+                    <h3>JPC7 Programming Competition</h3>
+                    <p>Took 1st place among about 300 participants in competitive programming.</p>
+                    <div class="card-footer"><span class="card-date">2023</span><span
+                            class="card-type">Programming</span></div>
+                </div>
+                <div class="competition-card" data-category="ml">
+                    <div class="card-glow"></div>
+                    <div class="card-icon"><i class="fas fa-star"></i></div>
+                    <div class="card-badge">Top 10</div>
+                    <h3>AI Week Hackathon</h3>
+                    <p>Built JARVIS, a face recognition access system with an LLM chat, in a timed hackathon.</p>
+                    <div class="card-footer"><span class="card-date">2024</span><span
+                            class="card-type">AI / Hackathon</span></div>
+                </div>
+                <div class="competition-card" data-category="ml">
+                    <div class="card-glow"></div>
+                    <div class="card-icon"><i class="fas fa-medal"></i></div>
+                    <div class="card-badge">Submission</div>
+                    <h3>Crown Prince Award</h3>
+                    <p>Submitted Hayat, an AI blood donation platform with forecasting models and a Llama 3 assistant.
+                    </p>
+                    <div class="card-footer"><span class="card-date">2026</span><span
+                            class="card-type">AI for Good</span></div>
+                </div>
+                <div class="competition-card" data-category="ml">
+                    <div class="card-glow"></div>
+                    <div class="card-icon"><i class="fas fa-users"></i></div>
+                    <div class="card-badge">Founder</div>
+                    <h3>Quinx</h3>
+                    <p>Founded and lead a competitive team across programming, ML, computer vision and hackathons.</p>
+                    <div class="card-footer"><span class="card-date">2023 - Present</span><span
+                            class="card-type">Team</span></div>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -350,179 +486,127 @@
         <div class="container">
             <h2 class="section-title"><span class="title-number">05.</span> Technical Skills</h2>
             <div class="skills-container">
-                <!-- Row 1: AI & ML | Languages -->
                 <div class="skills-row">
                     <div class="skills-category">
-                        <h3><i class="fas fa-brain"></i> AI & Machine Learning</h3>
+                        <h3><i class="fas fa-brain"></i> Core Strengths</h3>
                         <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info"><span class="skill-name">LLM Systems &amp; RAG</span><span
+                                        class="skill-percent">90%</span></div>
+                                <div class="skill-bar"><div class="skill-progress" data-progress="90"></div></div>
+                            </div>
                             <div class="skill-item">
                                 <div class="skill-info"><span class="skill-name">Deep Learning</span><span
                                         class="skill-percent">90%</span></div>
-                                <div class="skill-bar">
-                                    <div class="skill-progress" data-progress="90"></div>
-                                </div>
+                                <div class="skill-bar"><div class="skill-progress" data-progress="90"></div></div>
                             </div>
                             <div class="skill-item">
                                 <div class="skill-info"><span class="skill-name">Computer Vision</span><span
                                         class="skill-percent">90%</span></div>
-                                <div class="skill-bar">
-                                    <div class="skill-progress" data-progress="90"></div>
-                                </div>
+                                <div class="skill-bar"><div class="skill-progress" data-progress="90"></div></div>
                             </div>
                             <div class="skill-item">
-                                <div class="skill-info"><span class="skill-name">NLP & LLMs</span><span
+                                <div class="skill-info"><span class="skill-name">Voice AI Agents</span><span
                                         class="skill-percent">85%</span></div>
-                                <div class="skill-bar">
-                                    <div class="skill-progress" data-progress="85"></div>
-                                </div>
+                                <div class="skill-bar"><div class="skill-progress" data-progress="85"></div></div>
                             </div>
                             <div class="skill-item">
-                                <div class="skill-info"><span class="skill-name">Transformers</span><span
+                                <div class="skill-info"><span class="skill-name">LLM Evaluation</span><span
+                                        class="skill-percent">85%</span></div>
+                                <div class="skill-bar"><div class="skill-progress" data-progress="85"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span class="skill-name">Cloud Deployment (GCP)</span><span
                                         class="skill-percent">80%</span></div>
-                                <div class="skill-bar">
-                                    <div class="skill-progress" data-progress="80"></div>
-                                </div>
-                            </div>
-                            <div class="skill-item">
-                                <div class="skill-info"><span class="skill-name">Feature Engineering</span><span
-                                        class="skill-percent">85%</span></div>
-                                <div class="skill-bar">
-                                    <div class="skill-progress" data-progress="85"></div>
-                                </div>
-                            </div>
-                            <div class="skill-item">
-                                <div class="skill-info"><span class="skill-name">Statistical Analysis</span><span
-                                        class="skill-percent">85%</span></div>
-                                <div class="skill-bar">
-                                    <div class="skill-progress" data-progress="85"></div>
-                                </div>
+                                <div class="skill-bar"><div class="skill-progress" data-progress="80"></div></div>
                             </div>
                         </div>
                     </div>
                     <div class="skills-category">
-                        <h3><i class="fas fa-code"></i> Programming Languages</h3>
+                        <h3><i class="fas fa-robot"></i> LLMs &amp; Agents</h3>
                         <div class="tech-icons">
-                            <div class="tech-icon"><i class="fab fa-python"></i><span>Python</span></div>
-                            <div class="tech-icon"><i class="fas fa-chart-line"></i><span>R</span></div>
-                            <div class="tech-icon"><i class="fas fa-mobile-alt"></i><span>Flutter/Dart</span></div>
-                            <div class="tech-icon"><i class="fas fa-hashtag"></i><span>C#</span></div>
-                            <div class="tech-icon"><i class="fas fa-code"></i><span>C++</span></div>
-                            <div class="tech-icon"><i class="fas fa-database"></i><span>SQL</span></div>
-                            <div class="tech-icon"><i class="fab fa-java"></i><span>Java</span></div>
-                            <div class="tech-icon"><i class="fab fa-js-square"></i><span>JavaScript</span></div>
-                            <div class="tech-icon"><i class="fab fa-linux"></i><span>Linux/Bash</span></div>
+                            <div class="tech-icon"><i class="fas fa-comments"></i><span>GPT</span></div>
+                            <div class="tech-icon"><i class="fas fa-feather"></i><span>Claude</span></div>
+                            <div class="tech-icon"><i class="fab fa-google"></i><span>Gemini</span></div>
+                            <div class="tech-icon"><i class="fas fa-horse"></i><span>Llama 3</span></div>
+                            <div class="tech-icon"><i class="fas fa-link"></i><span>LangChain</span></div>
+                            <div class="tech-icon"><i class="fas fa-diagram-project"></i><span>LangGraph</span></div>
+                            <div class="tech-icon"><i class="fas fa-plug"></i><span>MCP</span></div>
+                            <div class="tech-icon"><i class="fas fa-wrench"></i><span>Function Calling</span></div>
+                            <div class="tech-icon"><i class="fas fa-magnifying-glass"></i><span>RAG</span></div>
+                            <div class="tech-icon"><i class="fas fa-vial"></i><span>LLM Eval</span></div>
                         </div>
                     </div>
                 </div>
 
-                <!-- Row 2: ML/DL Frameworks | Data Visualization -->
                 <div class="skills-row">
                     <div class="skills-category">
-                        <h3><i class="fas fa-robot"></i> ML & Deep Learning</h3>
+                        <h3><i class="fas fa-microchip"></i> ML &amp; Deep Learning</h3>
                         <div class="tech-icons">
-                            <div class="tech-icon"><i class="fas fa-cogs"></i><span>Sklearn</span></div>
-                            <div class="tech-icon"><i class="fas fa-brain"></i><span>TensorFlow</span></div>
-                            <div class="tech-icon"><i class="fas fa-layer-group"></i><span>Keras</span></div>
                             <div class="tech-icon"><i class="fas fa-fire"></i><span>PyTorch</span></div>
+                            <div class="tech-icon"><i class="fas fa-brain"></i><span>TensorFlow</span></div>
+                            <div class="tech-icon"><i class="fas fa-cogs"></i><span>scikit-learn</span></div>
+                            <div class="tech-icon"><i class="fas fa-face-smile"></i><span>HuggingFace</span></div>
+                            <div class="tech-icon"><i class="fas fa-sliders"></i><span>LoRA/PEFT</span></div>
                             <div class="tech-icon"><i class="fas fa-rocket"></i><span>XGBoost</span></div>
                             <div class="tech-icon"><i class="fas fa-cat"></i><span>CatBoost</span></div>
-                            <div class="tech-icon"><i class="fas fa-face-smile"></i><span>HuggingFace</span></div>
-                            <div class="tech-icon"><i class="fas fa-comment-dots"></i><span>Spacy/NLTK</span></div>
-                            <div class="tech-icon"><i class="fas fa-eye"></i><span>OpenCV</span></div>
                             <div class="tech-icon"><i class="fas fa-cube"></i><span>YOLO</span></div>
-                            <div class="tech-icon"><i class="fas fa-random"></i><span>CTGANs</span></div>
-                            <div class="tech-icon"><i class="fas fa-link"></i><span>RAG</span></div>
-                            <div class="tech-icon"><i class="fas fa-vector-square"></i><span>Embeddings</span></div>
+                            <div class="tech-icon"><i class="fas fa-eye"></i><span>OpenCV</span></div>
+                            <div class="tech-icon"><i class="fas fa-hand"></i><span>MediaPipe</span></div>
                         </div>
                     </div>
                     <div class="skills-category">
-                        <h3><i class="fas fa-chart-bar"></i> Data Manipulation & Visualization</h3>
+                        <h3><i class="fas fa-phone-volume"></i> Voice, APIs &amp; Automation</h3>
                         <div class="tech-icons">
-                            <div class="tech-icon"><i class="fas fa-table"></i><span>Pandas</span></div>
-                            <div class="tech-icon"><i class="fas fa-calculator"></i><span>NumPy</span></div>
-                            <div class="tech-icon"><i class="fas fa-chart-line"></i><span>Matplotlib</span></div>
-                            <div class="tech-icon"><i class="fas fa-chart-area"></i><span>Seaborn</span></div>
-                            <div class="tech-icon"><i class="fas fa-chart-pie"></i><span>Plotly</span></div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Row 3: Cloud & Deployment | Tools & Platforms -->
-                <div class="skills-row">
-                    <div class="skills-category">
-                        <h3><i class="fas fa-cloud"></i> Cloud & Deployment</h3>
-                        <div class="tech-icons">
-                            <div class="tech-icon"><i class="fab fa-aws"></i><span>AWS</span></div>
-                            <div class="tech-icon"><i class="fab fa-google"></i><span>GCP</span></div>
-                            <div class="tech-icon"><i class="fas fa-stream"></i><span>Streamlit</span></div>
-                            <div class="tech-icon"><i class="fab fa-docker"></i><span>Docker</span></div>
-                            <div class="tech-icon"><i class="fas fa-fire-alt"></i><span>Firebase</span></div>
-                            <div class="tech-icon"><i class="fas fa-bolt"></i><span>Supabase</span></div>
+                            <div class="tech-icon"><i class="fas fa-headset"></i><span>Retell AI</span></div>
+                            <div class="tech-icon"><i class="fas fa-wave-square"></i><span>ElevenLabs</span></div>
+                            <div class="tech-icon"><i class="fas fa-phone"></i><span>Twilio</span></div>
+                            <div class="tech-icon"><i class="fab fa-whatsapp"></i><span>WhatsApp API</span></div>
+                            <div class="tech-icon"><i class="fas fa-project-diagram"></i><span>n8n</span></div>
+                            <div class="tech-icon"><i class="fas fa-bolt"></i><span>FastAPI</span></div>
+                            <div class="tech-icon"><i class="fas fa-flask"></i><span>Flask</span></div>
                             <div class="tech-icon"><i class="fas fa-plug"></i><span>REST APIs</span></div>
                         </div>
                     </div>
-                    <div class="skills-category">
-                        <h3><i class="fas fa-tools"></i> Tools & Platforms</h3>
-                        <div class="tech-icons">
-                            <div class="tech-icon"><i class="fab fa-git-alt"></i><span>Git/GitHub</span></div>
-                            <div class="tech-icon"><i class="fas fa-play"></i><span>Actions</span></div>
-                            <div class="tech-icon"><i class="fas fa-book"></i><span>Jupyter</span></div>
-                            <div class="tech-icon"><i class="fas fa-laptop-code"></i><span>VS Code</span></div>
-                            <div class="tech-icon"><i class="fas fa-project-diagram"></i><span>n8n</span></div>
-                        </div>
-                    </div>
                 </div>
 
-                <!-- Row 4: Data Engineering | Databases -->
                 <div class="skills-row">
                     <div class="skills-category">
-                        <h3><i class="fas fa-exchange-alt"></i> Data Engineering</h3>
+                        <h3><i class="fas fa-cloud"></i> Cloud &amp; Data</h3>
                         <div class="tech-icons">
-                            <div class="tech-icon"><i class="fas fa-arrows-alt-h"></i><span>ETL</span></div>
-                            <div class="tech-icon"><i class="fas fa-bolt"></i><span>PySpark</span></div>
-                            <div class="tech-icon"><i class="fas fa-spider"></i><span>Scraping</span></div>
-                            <div class="tech-icon"><i class="fas fa-flask"></i><span>MLflow</span></div>
-                            <div class="tech-icon"><i class="fas fa-chart-line"></i><span>W&B</span></div>
-                            <div class="tech-icon"><i class="fas fa-code-branch"></i><span>DVC</span></div>
-                        </div>
-                    </div>
-                    <div class="skills-category">
-                        <h3><i class="fas fa-database"></i> Databases</h3>
-                        <div class="tech-icons">
+                            <div class="tech-icon"><i class="fab fa-google"></i><span>GCP</span></div>
+                            <div class="tech-icon"><i class="fas fa-database"></i><span>BigQuery</span></div>
+                            <div class="tech-icon"><i class="fas fa-server"></i><span>Cloud Run</span></div>
+                            <div class="tech-icon"><i class="fab fa-aws"></i><span>AWS</span></div>
+                            <div class="tech-icon"><i class="fab fa-docker"></i><span>Docker</span></div>
+                            <div class="tech-icon"><i class="fas fa-infinity"></i><span>CI/CD</span></div>
+                            <div class="tech-icon"><i class="fas fa-chart-pie"></i><span>LookML</span></div>
                             <div class="tech-icon"><i class="fas fa-database"></i><span>PostgreSQL</span></div>
-                            <div class="tech-icon"><i class="fas fa-database"></i><span>MySQL</span></div>
+                            <div class="tech-icon"><i class="fas fa-bolt"></i><span>Supabase</span></div>
                             <div class="tech-icon"><i class="fas fa-tree"></i><span>Pinecone</span></div>
                             <div class="tech-icon"><i class="fas fa-cubes"></i><span>ChromaDB</span></div>
-                            <div class="tech-icon"><i class="fas fa-vector-square"></i><span>Vector DBs</span></div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Row 5: Soft Skills | Languages -->
-                <div class="skills-row">
-                    <div class="skills-category">
-                        <h3><i class="fas fa-users"></i> Soft Skills</h3>
-                        <div class="tech-icons">
-                            <div class="tech-icon"><i class="fas fa-lightbulb"></i><span>Problem Solving</span></div>
-                            <div class="tech-icon"><i class="fas fa-pen"></i><span>Tech Writing</span></div>
-                            <div class="tech-icon"><i class="fas fa-users-cog"></i><span>Team Lead</span></div>
-                            <div class="tech-icon"><i class="fas fa-microphone"></i><span>Speaking</span></div>
-                            <div class="tech-icon"><i class="fas fa-brain"></i><span>Fast Learner</span></div>
-                            <div class="tech-icon"><i class="fas fa-sync"></i><span>Adaptable</span></div>
                         </div>
                     </div>
                     <div class="skills-category">
-                        <h3><i class="fas fa-language"></i> Languages</h3>
+                        <h3><i class="fas fa-code"></i> Languages &amp; Apps</h3>
                         <div class="tech-icons">
+                            <div class="tech-icon"><i class="fab fa-python"></i><span>Python</span></div>
+                            <div class="tech-icon"><i class="fas fa-database"></i><span>SQL</span></div>
+                            <div class="tech-icon"><i class="fas fa-mobile-alt"></i><span>Flutter/Dart</span></div>
+                            <div class="tech-icon"><i class="fab fa-android"></i><span>Kotlin</span></div>
+                            <div class="tech-icon"><i class="fab fa-react"></i><span>React</span></div>
+                            <div class="tech-icon"><i class="fab fa-js-square"></i><span>TypeScript</span></div>
+                            <div class="tech-icon"><i class="fas fa-code"></i><span>C++</span></div>
+                            <div class="tech-icon"><i class="fab fa-java"></i><span>Java</span></div>
+                            <div class="tech-icon"><i class="fas fa-chart-line"></i><span>R</span></div>
                             <div class="tech-icon"><i class="fas fa-comment"></i><span>Arabic (Native)</span></div>
                             <div class="tech-icon"><i class="fas fa-globe"></i><span>English (Fluent)</span></div>
                         </div>
                     </div>
                 </div>
 
-                <!-- Certifications Section -->
                 <div class="skills-category certifications-category">
-                    <h3><i class="fas fa-certificate"></i> Professional Certifications</h3>
+                    <h3><i class="fas fa-certificate"></i> Selected Certifications <span class="cert-count">(35+ in total)</span></h3>
                     <div class="certifications-grid">
                         <div class="certification-card">
                             <div class="cert-icon"><i class="fas fa-award"></i></div>
@@ -537,8 +621,7 @@
                             <div class="cert-content">
                                 <h4>Data Science Track</h4>
                                 <p class="cert-issuer">SHAI For AI • Oct 2024</p>
-                                <div class="cert-skills">Data Science, ML, DL, Statistical Analysis, Python, SQL, Git
-                                </div>
+                                <div class="cert-skills">Data Science, ML, DL, Statistical Analysis, Python, SQL, Git</div>
                             </div>
                         </div>
                         <div class="certification-card">
@@ -576,20 +659,30 @@
             <h2 class="section-title"><span class="title-number">06.</span> Get In Touch</h2>
             <div class="contact-content">
                 <div class="contact-text">
-                    <h3>Let's Build Something Amazing Together!</h3>
-                    <p>I'm always excited to discuss new opportunities, collaborate on AI projects, or compete in
-                        hackathons.</p>
-                    <a href="mailto:abdallahelhakawati@gmail.com" class="btn btn-primary btn-large"><i
-                            class="fas fa-paper-plane"></i> Say Hello</a>
+                    <h3>Let's build something that ships.</h3>
+                    <p>I'm open to AI, ML and forward deployed engineering roles in Saudi Arabia, the UAE, Qatar,
+                        Kuwait, Oman or remote. Happy to talk about LLM systems, voice agents or computer vision.</p>
+                    <div class="contact-buttons">
+                        <a href="mailto:abdallahelhakawati@gmail.com" class="btn btn-primary btn-large magnetic"><i
+                                class="fas fa-paper-plane"></i> Say Hello</a>
+                        <a href="assets/resume.pdf" class="btn btn-secondary btn-large magnetic" target="_blank" rel="noopener"><i
+                                class="fas fa-file-lines"></i> View CV</a>
+                    </div>
                 </div>
                 <div class="contact-socials">
-                    <a href="https://github.com/iHakawaTi" target="_blank" class="contact-social-card"><i
+                    <a href="https://github.com/iHakawaTi" target="_blank" rel="noopener me" class="contact-social-card"><i
                             class="fab fa-github"></i><span class="social-name">GitHub</span><span
                             class="social-handle">@iHakawaTi</span></a>
-                    <a href="https://www.linkedin.com/in/abdallahelhakawati/" target="_blank"
+                    <a href="https://www.linkedin.com/in/abdallahelhakawati/" target="_blank" rel="noopener me"
                         class="contact-social-card"><i class="fab fa-linkedin-in"></i><span
                             class="social-name">LinkedIn</span><span class="social-handle">abdallahelhakawati</span></a>
-                    <a href="https://codeforces.com/profile/iHakawaTi" target="_blank" class="contact-social-card"><i
+                    <a href="https://www.kaggle.com/abdallahelhakawati" target="_blank" rel="noopener me" class="contact-social-card"><i
+                            class="fab fa-kaggle"></i><span class="social-name">Kaggle</span><span
+                            class="social-handle">abdallahelhakawati</span></a>
+                    <a href="https://pypi.org/project/valencity/" target="_blank" rel="noopener" class="contact-social-card"><i
+                            class="fab fa-python"></i><span class="social-name">PyPI</span><span
+                            class="social-handle">valencity</span></a>
+                    <a href="https://codeforces.com/profile/iHakawaTi" target="_blank" rel="noopener me" class="contact-social-card"><i
                             class="fas fa-code"></i><span class="social-name">Codeforces</span><span
                             class="social-handle">@iHakawaTi</span></a>
                     <a href="mailto:abdallahelhakawati@gmail.com" class="contact-social-card"><i
@@ -602,14 +695,17 @@
 
     <footer class="footer">
         <div class="container">
-            <p class="footer-text">Designed & Built with <span class="heart">❤</span> by <span
+            <p class="footer-text">Designed &amp; Built with <span class="heart">❤</span> by <span
                     class="highlight">Abdallah El-Hakawati</span></p>
-            <p class="footer-copyright">© 2026 All Rights Reserved</p>
+            <p class="footer-copyright">© <span id="year">2026</span> Abdallah El-Hakawati · AI Engineer · Amman, Jordan</p>
         </div>
     </footer>
 
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
     <script src="js/particles.js"></script>
     <script src="js/main.js"></script>
+    <script src="js/effects.js"></script>
 </body>
 
 </html>
